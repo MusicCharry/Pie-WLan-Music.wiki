@@ -1,6 +1,12 @@
 Welcome to the Pie-WLan-Music wiki!
 
-## Switch to german keyboard via command line
+## Login to Raspberry PI3 Fedora
+```
+root
+Hans.Bothe
+```
+
+## Switch to German Keyboard via Command Line
 ```
 # Show current locale settings
 localectl
