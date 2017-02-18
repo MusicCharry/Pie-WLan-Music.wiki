@@ -1,4 +1,4 @@
-Welcome to the Pie-WLan-Music wiki!
+# Welcome to the PI-WLan-Music Wiki!
 
 ## Login to Raspberry PI3 Fedora
 ```
