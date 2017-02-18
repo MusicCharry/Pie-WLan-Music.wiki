@@ -2,8 +2,8 @@ Welcome to the Pie-WLan-Music wiki!
 
 ## Login to Raspberry PI3 Fedora
 ```
-root
-Hans.Bothe
+username: root
+password: Hans.Bothe
 ```
 
 ## Switch to German Keyboard via Command Line
