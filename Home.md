@@ -7,4 +7,7 @@ localectl
 
 # List al available locale settings
 localectl list-keymaps
+
+# Change console keymap
+localectl set-keymap de-nodeadkeys
 ```
