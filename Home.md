@@ -11,7 +11,7 @@ password: Hans.Bothe
 # Show current locale settings
 localectl
 
-# List al available locale settings
+# List all available locale settings
 localectl list-keymaps
 
 # Change console keymap
